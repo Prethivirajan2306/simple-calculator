@@ -1,4 +1,5 @@
 # Ex04 Simple Calculator - React Project
+
 ## Date:05-12-2026
 ## Name : Prethivirajan L
 ## Reg No : 212224040251
@@ -49,6 +50,7 @@ Upload to GitHub Pages for free hosting.
 
 ## PROGRAM
 
+<<<<<<< HEAD
 ## Calculator.jsx
 ```java
 
@@ -205,13 +207,18 @@ export default App;
 ```
 
 
+=======
+>>>>>>> b600c0adf8cd6e0b99fcce967e15e39f9ad25ab5
 
 
 ## OUTPUT
 
 
+<<<<<<< HEAD
 ![alt text](<images/Screenshot (247).png>)
 
 
+=======
+>>>>>>> b600c0adf8cd6e0b99fcce967e15e39f9ad25ab5
 ## RESULT
 The program for developing a simple calculator in React.js is executed successfully.
