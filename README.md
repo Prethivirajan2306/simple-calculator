@@ -8,6 +8,7 @@
 To  develop a Simple Calculator using React.js with clean and responsive design, ensuring a smooth user experience across different screen sizes.
 
 ## ALGORITHM
+
 ### STEP 1
 Create a React App.
 
@@ -207,18 +208,11 @@ export default App;
 ```
 
 
-=======
->>>>>>> b600c0adf8cd6e0b99fcce967e15e39f9ad25ab5
-
-
 ## OUTPUT
 
 
-<<<<<<< HEAD
 ![alt text](<images/Screenshot (247).png>)
 
 
-=======
->>>>>>> b600c0adf8cd6e0b99fcce967e15e39f9ad25ab5
 ## RESULT
 The program for developing a simple calculator in React.js is executed successfully.
